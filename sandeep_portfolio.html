@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nyamthabad Sandeep | Portfolio</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --muted:#5b6475; --accent:#2864dc; --line:#e4e9f1; --panel:#f5f7fb; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:var(--ink); background:#f8fafc; line-height:1.6; }
+    .wrap { width:min(900px, 92%); margin:0 auto; padding:28px 0 48px; }
+    header { padding:24px 0 30px; border-bottom:1px solid var(--line); }
+    .eyebrow { margin:0 0 8px; color:var(--accent); font-size:.82rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+    h1 { margin:0; font-size:clamp(2rem,7vw,3.2rem); line-height:1.12; letter-spacing:-.04em; }
+    .intro { max-width:650px; color:var(--muted); font-size:1.05rem; margin:16px 0 0; }
+    section { padding:28px 0; }
+    h2 { margin:0 0 14px; font-size:1.35rem; letter-spacing:-.02em; }
+    .about { display:grid; grid-template-columns:1.2fr .8fr; gap:20px; align-items:start; }
+    .panel { background:white; border:1px solid var(--line); border-radius:16px; padding:20px; box-shadow:0 8px 24px rgba(23,32,51,.04); }
+    p { margin:0 0 12px; }
+    .skills { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+    .skill { display:inline-block; border:1px solid #d8e2f3; background:#f1f5ff; color:#244b99; border-radius:999px; padding:5px 10px; font-size:.9rem; }
+    .project { display:grid; grid-template-columns:1fr auto; gap:14px; align-items:start; }
+    .project h3 { margin:0 0 8px; font-size:1.1rem; }
+    .tag { color:var(--accent); font-size:.85rem; font-weight:700; background:#edf3ff; border-radius:8px; padding:5px 9px; white-space:nowrap; }
+    .muted { color:var(--muted); }
+    footer { border-top:1px solid var(--line); padding-top:18px; color:var(--muted); font-size:.9rem; }
+    @media (max-width:640px) {
+      .wrap { width:min(100% - 32px, 900px); padding-top:16px; }
+      .about { grid-template-columns:1fr; }
+      .project { grid-template-columns:1fr; }
+      .tag { justify-self:start; }
+      .panel { padding:17px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="eyebrow">Computer Science Engineering · Portfolio</p>
+      <h1>Nyamthabad Sandeep</h1>
+      <p class="intro">I’m a CSE student at Methodist College of Engineering and Technology, interested in building practical software with a focus on backend development, IoT, and AI/ML.</p>
+    </header>
+
+    <section aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div class="about">
+        <div class="panel">
+          <p>I enjoy learning how software systems work and turning ideas into useful projects. I’m currently developing my skills in programming, web technologies, and application development.</p>
+          <p class="muted">My goal is to build reliable, useful applications while continuing to strengthen my technical foundations.</p>
+        </div>
+        <div class="panel">
+          <h3 style="margin:0 0 8px">Skills & tools</h3>
+          <div class="skills">
+            <span class="skill">Python</span><span class="skill">C</span><span class="skill">HTML/CSS</span>
+            <span class="skill">SQL</span><span class="skill">GitHub</span><span class="skill">Arduino IDE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="project-title">
+      <h2 id="project-title">Project</h2>
+      <article class="panel project">
+        <div>
+          <h3>Security Chaos Engineering Lab (SCEL)</h3>
+          <p class="muted">A team-based cybersecurity platform for safely testing web-application security controls. It supports controlled experiments with issues such as SQL injection, cross-site scripting, and brute-force login attempts.</p>
+          <p class="muted">My contribution: developing the target web application and its configurable security controls.</p>
+        </div>
+        <span class="tag">Cybersecurity · Flask</span>
+      </article>
+    </section>
+
+    <footer>Portfolio · Built with HTML and embedded CSS</footer>
+  </main>
+</body>
+</html>
